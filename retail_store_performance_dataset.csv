@@ -1,0 +1,201 @@
+Store_ID,Store_Name,Location,Product_Category,Date,Sales,Profit,Quantity_Sold
+S001,Chennai Central,Chennai,Beauty,2025-04-08,45577,9511,24
+S008,Erode Center,Erode,Electronics,2025-01-31,36965,7472,71
+S008,Erode Center,Erode,Clothing,2025-04-22,17665,2111,68
+S002,Madurai Mart,Madurai,Beauty,2025-02-19,31522,3348,81
+S001,Chennai Central,Chennai,Electronics,2025-02-25,31159,3738,65
+S003,Coimbatore Hub,Coimbatore,Beauty,2025-01-02,6861,745,99
+S007,Tirunelveli Store,Tirunelveli,Clothing,2025-02-19,46867,9293,18
+S001,Chennai Central,Chennai,Beauty,2025-04-27,14098,3521,94
+S006,Vellore Market,Vellore,Groceries,2025-01-12,34456,2829,91
+S001,Chennai Central,Chennai,Electronics,2025-05-09,40525,6817,38
+S006,Vellore Market,Vellore,Beauty,2025-04-29,8751,2062,41
+S003,Coimbatore Hub,Coimbatore,Electronics,2025-02-12,21381,5174,87
+S004,Trichy Plaza,Tiruchirappalli,Clothing,2025-02-10,8519,1548,61
+S004,Trichy Plaza,Tiruchirappalli,Beauty,2025-04-02,25989,4750,69
+S008,Erode Center,Erode,Clothing,2025-06-20,41058,5604,76
+S007,Tirunelveli Store,Tirunelveli,Clothing,2025-05-28,28337,2923,15
+S005,Salem Square,Salem,Clothing,2025-04-15,22366,5138,75
+S004,Trichy Plaza,Tiruchirappalli,Groceries,2025-02-02,13898,2504,5
+S001,Chennai Central,Chennai,Electronics,2025-03-04,6568,912,46
+S007,Tirunelveli Store,Tirunelveli,Clothing,2025-02-27,41457,5747,86
+S004,Trichy Plaza,Tiruchirappalli,Electronics,2025-05-11,16449,2329,20
+S008,Erode Center,Erode,Beauty,2025-05-24,8432,1322,98
+S005,Salem Square,Salem,Clothing,2025-03-08,40996,7598,92
+S008,Erode Center,Erode,Home Appliances,2025-01-10,43717,7874,45
+S004,Trichy Plaza,Tiruchirappalli,Groceries,2025-06-01,25945,5790,77
+S006,Vellore Market,Vellore,Electronics,2025-06-13,10497,1178,31
+S008,Erode Center,Erode,Electronics,2025-06-19,31414,7714,49
+S004,Trichy Plaza,Tiruchirappalli,Beauty,2025-02-17,10955,2471,31
+S008,Erode Center,Erode,Beauty,2025-06-16,15312,1512,65
+S002,Madurai Mart,Madurai,Clothing,2025-01-19,35737,4730,56
+S003,Coimbatore Hub,Coimbatore,Groceries,2025-01-12,10700,1714,85
+S006,Vellore Market,Vellore,Groceries,2025-01-31,8435,869,16
+S006,Vellore Market,Vellore,Beauty,2025-06-22,9977,1303,93
+S003,Coimbatore Hub,Coimbatore,Beauty,2025-05-24,9993,1945,65
+S008,Erode Center,Erode,Clothing,2025-01-03,11041,1091,39
+S001,Chennai Central,Chennai,Groceries,2025-06-18,13924,1559,98
+S002,Madurai Mart,Madurai,Groceries,2025-01-14,38692,4292,58
+S007,Tirunelveli Store,Tirunelveli,Groceries,2025-06-08,46834,11126,65
+S005,Salem Square,Salem,Electronics,2025-05-25,47647,5859,9
+S007,Tirunelveli Store,Tirunelveli,Electronics,2025-01-15,23530,3112,81
+S006,Vellore Market,Vellore,Groceries,2025-05-26,13118,2515,80
+S008,Erode Center,Erode,Home Appliances,2025-01-02,44721,3924,98
+S002,Madurai Mart,Madurai,Home Appliances,2025-02-06,32614,2647,40
+S005,Salem Square,Salem,Clothing,2025-01-21,20741,4679,45
+S002,Madurai Mart,Madurai,Clothing,2025-01-16,35747,6085,64
+S007,Tirunelveli Store,Tirunelveli,Groceries,2025-03-10,44515,7863,82
+S007,Tirunelveli Store,Tirunelveli,Home Appliances,2025-03-25,27570,3864,97
+S005,Salem Square,Salem,Home Appliances,2025-03-13,9793,1445,93
+S007,Tirunelveli Store,Tirunelveli,Electronics,2025-04-22,33594,7639,95
+S008,Erode Center,Erode,Groceries,2025-05-20,17658,1950,76
+S002,Madurai Mart,Madurai,Groceries,2025-01-29,27947,6124,54
+S007,Tirunelveli Store,Tirunelveli,Groceries,2025-05-14,26816,4601,8
+S005,Salem Square,Salem,Home Appliances,2025-05-17,35240,5016,42
+S001,Chennai Central,Chennai,Clothing,2025-03-21,19114,3261,46
+S003,Coimbatore Hub,Coimbatore,Groceries,2025-01-08,19305,1650,40
+S007,Tirunelveli Store,Tirunelveli,Home Appliances,2025-04-09,22149,2051,50
+S004,Trichy Plaza,Tiruchirappalli,Home Appliances,2025-01-23,21671,3925,68
+S007,Tirunelveli Store,Tirunelveli,Groceries,2025-01-09,37838,9203,96
+S006,Vellore Market,Vellore,Electronics,2025-06-20,21447,3118,83
+S005,Salem Square,Salem,Home Appliances,2025-03-27,47771,7058,57
+S006,Vellore Market,Vellore,Beauty,2025-04-15,28006,6965,96
+S005,Salem Square,Salem,Electronics,2025-06-16,24297,4557,11
+S004,Trichy Plaza,Tiruchirappalli,Beauty,2025-05-27,43512,8753,63
+S008,Erode Center,Erode,Electronics,2025-03-19,5040,1040,99
+S007,Tirunelveli Store,Tirunelveli,Home Appliances,2025-03-17,14097,2668,45
+S008,Erode Center,Erode,Beauty,2025-06-11,29305,5916,71
+S002,Madurai Mart,Madurai,Groceries,2025-05-05,15463,3315,20
+S008,Erode Center,Erode,Electronics,2025-01-31,31058,3834,60
+S008,Erode Center,Erode,Electronics,2025-06-02,47453,6831,71
+S005,Salem Square,Salem,Home Appliances,2025-03-25,5896,1366,38
+S008,Erode Center,Erode,Home Appliances,2025-06-29,42293,4018,79
+S003,Coimbatore Hub,Coimbatore,Home Appliances,2025-01-21,9539,2047,59
+S004,Trichy Plaza,Tiruchirappalli,Beauty,2025-03-30,48390,11176,41
+S003,Coimbatore Hub,Coimbatore,Clothing,2025-03-10,13453,3319,15
+S004,Trichy Plaza,Tiruchirappalli,Electronics,2025-01-08,28709,6182,33
+S005,Salem Square,Salem,Groceries,2025-03-01,33368,7245,28
+S007,Tirunelveli Store,Tirunelveli,Electronics,2025-05-15,26914,4628,64
+S001,Chennai Central,Chennai,Home Appliances,2025-02-10,42425,9994,25
+S001,Chennai Central,Chennai,Home Appliances,2025-01-30,17958,2193,25
+S006,Vellore Market,Vellore,Beauty,2025-06-06,48316,7411,26
+S006,Vellore Market,Vellore,Clothing,2025-03-06,43968,8869,18
+S008,Erode Center,Erode,Clothing,2025-03-06,16707,2380,65
+S002,Madurai Mart,Madurai,Home Appliances,2025-06-17,25821,3268,57
+S007,Tirunelveli Store,Tirunelveli,Groceries,2025-01-16,40843,8839,94
+S001,Chennai Central,Chennai,Home Appliances,2025-02-07,13975,3155,36
+S001,Chennai Central,Chennai,Home Appliances,2025-01-27,16675,3712,53
+S001,Chennai Central,Chennai,Clothing,2025-05-30,29337,3747,10
+S003,Coimbatore Hub,Coimbatore,Groceries,2025-03-22,36684,3784,7
+S007,Tirunelveli Store,Tirunelveli,Beauty,2025-06-21,23725,5702,65
+S006,Vellore Market,Vellore,Home Appliances,2025-06-07,46172,10594,19
+S006,Vellore Market,Vellore,Electronics,2025-02-06,32124,5726,17
+S002,Madurai Mart,Madurai,Electronics,2025-03-08,46033,11503,56
+S005,Salem Square,Salem,Beauty,2025-06-17,42610,3792,61
+S007,Tirunelveli Store,Tirunelveli,Beauty,2025-05-05,20874,3827,36
+S007,Tirunelveli Store,Tirunelveli,Groceries,2025-03-16,41685,8122,32
+S001,Chennai Central,Chennai,Clothing,2025-05-27,14200,1581,33
+S007,Tirunelveli Store,Tirunelveli,Beauty,2025-05-10,47185,10248,88
+S007,Tirunelveli Store,Tirunelveli,Groceries,2025-01-31,34805,6368,74
+S004,Trichy Plaza,Tiruchirappalli,Clothing,2025-06-09,13355,2273,44
+S007,Tirunelveli Store,Tirunelveli,Beauty,2025-05-16,7548,671,85
+S008,Erode Center,Erode,Clothing,2025-03-24,5819,1141,22
+S003,Coimbatore Hub,Coimbatore,Home Appliances,2025-06-27,35316,6908,66
+S003,Coimbatore Hub,Coimbatore,Clothing,2025-03-17,9124,2234,81
+S005,Salem Square,Salem,Home Appliances,2025-05-13,19883,4036,99
+S002,Madurai Mart,Madurai,Electronics,2025-06-15,13921,2014,57
+S007,Tirunelveli Store,Tirunelveli,Electronics,2025-01-31,40381,6922,33
+S003,Coimbatore Hub,Coimbatore,Electronics,2025-03-20,37432,5925,39
+S001,Chennai Central,Chennai,Clothing,2025-04-13,32206,5604,29
+S003,Coimbatore Hub,Coimbatore,Electronics,2025-01-05,13807,1863,66
+S007,Tirunelveli Store,Tirunelveli,Home Appliances,2025-03-14,40293,6304,17
+S006,Vellore Market,Vellore,Beauty,2025-06-01,17445,2078,46
+S002,Madurai Mart,Madurai,Beauty,2025-01-09,42595,6461,75
+S002,Madurai Mart,Madurai,Groceries,2025-06-30,29902,5107,21
+S005,Salem Square,Salem,Home Appliances,2025-01-09,36254,3630,34
+S003,Coimbatore Hub,Coimbatore,Home Appliances,2025-02-25,45332,6378,40
+S007,Tirunelveli Store,Tirunelveli,Groceries,2025-05-17,46906,9391,25
+S004,Trichy Plaza,Tiruchirappalli,Beauty,2025-06-19,48489,8023,40
+S001,Chennai Central,Chennai,Groceries,2025-03-11,41104,5276,15
+S008,Erode Center,Erode,Clothing,2025-02-24,35370,4044,29
+S006,Vellore Market,Vellore,Groceries,2025-04-19,48979,6109,68
+S006,Vellore Market,Vellore,Electronics,2025-01-29,33381,3046,30
+S007,Tirunelveli Store,Tirunelveli,Groceries,2025-02-03,26726,4905,19
+S001,Chennai Central,Chennai,Home Appliances,2025-05-19,6653,1054,83
+S004,Trichy Plaza,Tiruchirappalli,Home Appliances,2025-05-08,14447,1926,19
+S007,Tirunelveli Store,Tirunelveli,Groceries,2025-05-08,20039,2779,89
+S003,Coimbatore Hub,Coimbatore,Electronics,2025-05-29,22309,3822,74
+S001,Chennai Central,Chennai,Electronics,2025-06-25,35867,7740,99
+S003,Coimbatore Hub,Coimbatore,Groceries,2025-04-05,27496,6397,37
+S002,Madurai Mart,Madurai,Electronics,2025-03-22,20205,3348,67
+S007,Tirunelveli Store,Tirunelveli,Beauty,2025-06-11,49310,10210,68
+S003,Coimbatore Hub,Coimbatore,Beauty,2025-01-17,14193,1620,14
+S007,Tirunelveli Store,Tirunelveli,Groceries,2025-04-23,44346,3631,23
+S004,Trichy Plaza,Tiruchirappalli,Electronics,2025-02-16,27568,2483,81
+S002,Madurai Mart,Madurai,Clothing,2025-06-01,45772,9914,32
+S006,Vellore Market,Vellore,Clothing,2025-02-11,27874,6773,71
+S007,Tirunelveli Store,Tirunelveli,Groceries,2025-03-18,26561,6503,82
+S007,Tirunelveli Store,Tirunelveli,Beauty,2025-02-22,6319,1111,51
+S002,Madurai Mart,Madurai,Clothing,2025-02-21,36691,7355,10
+S008,Erode Center,Erode,Beauty,2025-01-02,12321,1668,33
+S008,Erode Center,Erode,Home Appliances,2025-06-09,12467,1895,23
+S006,Vellore Market,Vellore,Electronics,2025-02-18,23723,2138,41
+S005,Salem Square,Salem,Home Appliances,2025-06-29,19005,3314,16
+S002,Madurai Mart,Madurai,Electronics,2025-01-19,15692,3208,40
+S004,Trichy Plaza,Tiruchirappalli,Clothing,2025-05-21,37938,4208,49
+S003,Coimbatore Hub,Coimbatore,Electronics,2025-02-16,5187,1274,86
+S002,Madurai Mart,Madurai,Electronics,2025-01-06,7236,1703,59
+S001,Chennai Central,Chennai,Groceries,2025-03-12,31298,6394,13
+S007,Tirunelveli Store,Tirunelveli,Home Appliances,2025-03-04,20135,3899,84
+S008,Erode Center,Erode,Beauty,2025-04-19,29809,3767,24
+S007,Tirunelveli Store,Tirunelveli,Groceries,2025-03-09,26005,5823,66
+S008,Erode Center,Erode,Electronics,2025-06-16,35491,7517,15
+S001,Chennai Central,Chennai,Groceries,2025-03-07,48268,5053,71
+S007,Tirunelveli Store,Tirunelveli,Beauty,2025-04-17,35171,7780,22
+S007,Tirunelveli Store,Tirunelveli,Beauty,2025-01-25,26718,4793,49
+S004,Trichy Plaza,Tiruchirappalli,Beauty,2025-04-01,37520,5609,56
+S007,Tirunelveli Store,Tirunelveli,Groceries,2025-03-22,29486,3938,21
+S004,Trichy Plaza,Tiruchirappalli,Beauty,2025-03-13,26232,4755,61
+S002,Madurai Mart,Madurai,Clothing,2025-06-18,45665,9426,25
+S005,Salem Square,Salem,Electronics,2025-03-24,32231,4445,21
+S007,Tirunelveli Store,Tirunelveli,Clothing,2025-03-11,48033,7951,82
+S006,Vellore Market,Vellore,Beauty,2025-04-15,17199,4043,31
+S001,Chennai Central,Chennai,Electronics,2025-04-03,42502,7292,7
+S003,Coimbatore Hub,Coimbatore,Home Appliances,2025-04-12,32699,4925,85
+S008,Erode Center,Erode,Clothing,2025-02-26,48007,8148,41
+S008,Erode Center,Erode,Electronics,2025-02-18,39478,9751,88
+S004,Trichy Plaza,Tiruchirappalli,Beauty,2025-02-24,34249,7931,57
+S006,Vellore Market,Vellore,Electronics,2025-02-10,49722,5907,43
+S004,Trichy Plaza,Tiruchirappalli,Home Appliances,2025-06-04,31850,4757,19
+S008,Erode Center,Erode,Groceries,2025-05-10,17290,1431,68
+S003,Coimbatore Hub,Coimbatore,Clothing,2025-02-13,39261,3539,26
+S001,Chennai Central,Chennai,Clothing,2025-05-14,8276,1578,21
+S002,Madurai Mart,Madurai,Clothing,2025-04-07,13696,3340,98
+S005,Salem Square,Salem,Beauty,2025-01-17,19952,3388,48
+S004,Trichy Plaza,Tiruchirappalli,Groceries,2025-05-15,42243,10224,37
+S003,Coimbatore Hub,Coimbatore,Clothing,2025-02-22,24589,2317,75
+S001,Chennai Central,Chennai,Clothing,2025-01-08,27561,6446,38
+S002,Madurai Mart,Madurai,Home Appliances,2025-03-27,32541,6016,45
+S005,Salem Square,Salem,Electronics,2025-06-04,38793,4528,68
+S001,Chennai Central,Chennai,Clothing,2025-03-04,27141,4606,47
+S008,Erode Center,Erode,Beauty,2025-03-01,13809,2873,32
+S003,Coimbatore Hub,Coimbatore,Groceries,2025-03-21,6394,1455,26
+S004,Trichy Plaza,Tiruchirappalli,Clothing,2025-02-05,24193,3734,6
+S005,Salem Square,Salem,Electronics,2025-02-26,22551,3308,67
+S004,Trichy Plaza,Tiruchirappalli,Beauty,2025-02-23,34585,5444,49
+S003,Coimbatore Hub,Coimbatore,Groceries,2025-04-08,38653,7871,60
+S006,Vellore Market,Vellore,Groceries,2025-02-21,30184,2550,7
+S002,Madurai Mart,Madurai,Clothing,2025-03-23,7951,1310,84
+S005,Salem Square,Salem,Beauty,2025-01-20,15802,2131,86
+S002,Madurai Mart,Madurai,Groceries,2025-01-09,28340,3616,69
+S002,Madurai Mart,Madurai,Beauty,2025-04-12,37126,6537,66
+S007,Tirunelveli Store,Tirunelveli,Clothing,2025-05-22,6006,738,75
+S004,Trichy Plaza,Tiruchirappalli,Electronics,2025-06-04,17322,1537,23
+S002,Madurai Mart,Madurai,Clothing,2025-02-09,20410,3800,39
+S008,Erode Center,Erode,Electronics,2025-01-15,31397,6318,57
+S006,Vellore Market,Vellore,Home Appliances,2025-02-24,44670,10242,65
+S005,Salem Square,Salem,Home Appliances,2025-04-08,17286,2327,52
+S005,Salem Square,Salem,Electronics,2025-01-10,29914,2586,75
+S005,Salem Square,Salem,Groceries,2025-05-18,41511,10128,64
+S008,Erode Center,Erode,Electronics,2025-05-08,32831,4636,22
+S005,Salem Square,Salem,Clothing,2025-03-14,11147,2664,98

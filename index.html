@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retail Performance Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+
+    <main class="container">
+        <header class="hero">
+            <div>
+                <p class="eyebrow">Retail Analytics</p>
+                <h1>Store Performance Dashboard</h1>
+                <p class="subhead">Data-driven snapshot of sales, profit, and volume across stores and categories.</p>
+            </div>
+            <div class="meta-card">
+                <span>Last Updated</span>
+                <strong>{{ last_updated }}</strong>
+            </div>
+        </header>
+
+        <section class="kpi-grid">
+            <article class="kpi-card">
+                <span>Total Sales</span>
+                <strong>Rs {{ '{:,.0f}'.format(kpis.total_sales) }}</strong>
+            </article>
+            <article class="kpi-card">
+                <span>Total Profit</span>
+                <strong>Rs {{ '{:,.0f}'.format(kpis.total_profit) }}</strong>
+            </article>
+            <article class="kpi-card">
+                <span>Units Sold</span>
+                <strong>{{ '{:,}'.format(kpis.total_units) }}</strong>
+            </article>
+            <article class="kpi-card">
+                <span>Total Records</span>
+                <strong>{{ '{:,}'.format(kpis.record_count) }}</strong>
+            </article>
+            <article class="kpi-card">
+                <span>Top Store by Profit</span>
+                <strong>{{ kpis.top_store }}</strong>
+            </article>
+            <article class="kpi-card">
+                <span>Top Category by Sales</span>
+                <strong>{{ kpis.top_category }}</strong>
+            </article>
+        </section>
+
+        <section class="charts-grid">
+            <article class="panel">
+                <h2>Sales by Category</h2>
+                <canvas id="salesCategoryChart"></canvas>
+            </article>
+            <article class="panel">
+                <h2>Profit by Store</h2>
+                <canvas id="profitStoreChart"></canvas>
+            </article>
+            <article class="panel panel-wide">
+                <h2>Monthly Sales Trend</h2>
+                <canvas id="monthlySalesChart"></canvas>
+            </article>
+        </section>
+
+        <section class="panel table-panel">
+            <div class="table-toolbar">
+                <h2>Recent Transactions</h2>
+                <div class="filters">
+                    <input type="search" id="searchInput" placeholder="Search store, location, or category">
+                    <select id="locationFilter">
+                        <option value="">All Locations</option>
+                        {% for location in locations %}
+                        <option value="{{ location|lower }}">{{ location }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+            </div>
+
+            <div class="table-wrap">
+                <table id="transactionsTable">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Store</th>
+                            <th>Location</th>
+                            <th>Category</th>
+                            <th>Sales</th>
+                            <th>Profit</th>
+                            <th>Units</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for row in table_rows %}
+                        <tr>
+                            <td>{{ row.Date }}</td>
+                            <td>{{ row.Store_Name }}</td>
+                            <td>{{ row.Location }}</td>
+                            <td>{{ row.Product_Category }}</td>
+                            <td>Rs {{ '{:,.0f}'.format(row.Sales) }}</td>
+                            <td>Rs {{ '{:,.0f}'.format(row.Profit) }}</td>
+                            <td>{{ row.Quantity_Sold }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const chartData = {{ charts | tojson }};
+
+        const baseGridColor = "rgba(66, 71, 112, 0.18)";
+        const fontFamily = "Space Grotesk";
+
+        new Chart(document.getElementById("salesCategoryChart"), {
+            type: "doughnut",
+            data: {
+                labels: chartData.sales_by_category.labels,
+                datasets: [{
+                    data: chartData.sales_by_category.values,
+                    backgroundColor: ["#f08d49", "#2c7a7b", "#26408b", "#d95d39", "#6b8f71"],
+                    borderWidth: 0
+                }]
+            },
+            options: {
+                plugins: {
+                    legend: { labels: { font: { family: fontFamily } } }
+                }
+            }
+        });
+
+        new Chart(document.getElementById("profitStoreChart"), {
+            type: "bar",
+            data: {
+                labels: chartData.profit_by_store.labels,
+                datasets: [{
+                    label: "Profit",
+                    data: chartData.profit_by_store.values,
+                    backgroundColor: "rgba(38, 64, 139, 0.85)",
+                    borderRadius: 8,
+                    maxBarThickness: 34
+                }]
+            },
+            options: {
+                scales: {
+                    y: { grid: { color: baseGridColor } },
+                    x: { grid: { display: false } }
+                },
+                plugins: {
+                    legend: { display: false }
+                }
+            }
+        });
+
+        new Chart(document.getElementById("monthlySalesChart"), {
+            type: "line",
+            data: {
+                labels: chartData.monthly_sales.labels,
+                datasets: [{
+                    label: "Monthly Sales",
+                    data: chartData.monthly_sales.values,
+                    borderColor: "#d95d39",
+                    backgroundColor: "rgba(217, 93, 57, 0.15)",
+                    fill: true,
+                    tension: 0.35,
+                    pointRadius: 4
+                }]
+            },
+            options: {
+                scales: {
+                    y: { grid: { color: baseGridColor } },
+                    x: { grid: { color: baseGridColor } }
+                }
+            }
+        });
+
+        const searchInput = document.getElementById("searchInput");
+        const locationFilter = document.getElementById("locationFilter");
+        const rows = Array.from(document.querySelectorAll("#transactionsTable tbody tr"));
+
+        function applyFilters() {
+            const text = searchInput.value.trim().toLowerCase();
+            const location = locationFilter.value;
+
+            rows.forEach((row) => {
+                const store = row.cells[1].textContent.toLowerCase();
+                const rowLocation = row.cells[2].textContent.toLowerCase();
+                const category = row.cells[3].textContent.toLowerCase();
+
+                const textMatch = !text || store.includes(text) || rowLocation.includes(text) || category.includes(text);
+                const locationMatch = !location || rowLocation === location;
+                row.style.display = textMatch && locationMatch ? "" : "none";
+            });
+        }
+
+        searchInput.addEventListener("input", applyFilters);
+        locationFilter.addEventListener("change", applyFilters);
+    </script>
+</body>
+</html>
